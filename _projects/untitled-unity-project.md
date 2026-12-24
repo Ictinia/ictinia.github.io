@@ -68,6 +68,7 @@ public class SpeechNPC : MonoBehaviour
         output = SpeechOutput.Get();
         if (output == null)
         {
+            Debug.LogWarning("No listener")
             return;
         }
 
@@ -76,6 +77,7 @@ public class SpeechNPC : MonoBehaviour
 
         if (clipData == null)
         {
+            Debug.LogWarning("No syllable sound")
             return;
         }
 
@@ -211,6 +213,7 @@ public class SpeechNPC : MonoBehaviour
 
         if (!syllableSound.GetData(raw, 0) || syllableSound.samples < 2)
         {
+            Debug.LogWarning("Couldn't read " + syllableSound.name)
             return;
         }
 

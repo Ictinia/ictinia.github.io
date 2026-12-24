@@ -4,7 +4,7 @@ title: "Portfolio"
 permalink: /
 ---
 
-Hey! Welcome to my site. I'm a software engineer with 2 years of experience who also works on games!
+Hey! My name is Nat and welcome to my site. I'm a software engineer with 2 years of experience who also works on games!
 
 I also roast coffee! Check me out at [Animal Tracks](https://www.animaltracks.coffee)
 
