@@ -146,6 +146,29 @@ pre code {
   background: none;
 }
 
+.code-box {
+  margin: 1rem 0;
+  background: var(--color-code);
+}
+
+.code-box summary {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.code-box summary::after {
+  content: "Show code";
+}
+
+.code-box[open] summary::after {
+  content: "Hide code";
+}
+
+.code-box pre {
+  margin: 0;
+  background: none;
+}
+
 .text-image {
   display: flow-root;
   margin: 2.5rem 0;
