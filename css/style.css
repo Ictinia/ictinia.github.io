@@ -4,8 +4,10 @@
   --color-text: #1c1a17;
   --color-muted: #55524b;
   --color-link: #844234;
+  --color-code: rgb(255 255 255 / 40%);
   --font-body: "EB Garamond", Garamond, Georgia, serif;
   --font-label: Inter, Helvetica, Arial, sans-serif;
+  --font-code: ui-monospace, Consolas, Menlo, monospace;
   --page-padding-x: clamp(7rem, 12vw, 14rem);
   --column-width: 25rem;
 }
@@ -125,6 +127,25 @@ dl {
   font-size: 1.1875rem;
 }
 
+code {
+  padding: 0.1em 0.3em;
+  background: var(--color-code);
+  font: 0.875em/1.5 var(--font-code);
+}
+
+pre {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  background: var(--color-code);
+  tab-size: 4;
+}
+
+pre code {
+  padding: 0;
+  background: none;
+}
+
 .text-image {
   display: flow-root;
   margin: 2.5rem 0;
@@ -214,6 +235,7 @@ dl {
   --sidebar-width: max(8rem, 28vw - 7rem);
   display: grid;
   grid-template-columns: var(--sidebar-width) 1fr;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
 }
 
 .sidebar {
