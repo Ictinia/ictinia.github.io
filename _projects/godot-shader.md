@@ -3,7 +3,7 @@ title: Godot Shader Implementation
 engine: Godot
 languages: [GDShader]
 tools: [Blender, MTree]
-order: 1
+order: 2
 image: /images/godot-shader/godotrees.jpg
 gif: /images/godot-shader/trees.gif
 ---

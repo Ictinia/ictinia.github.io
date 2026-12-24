@@ -25,6 +25,7 @@ using UnityEngine;
 
 public class SpeechNPC : MonoBehaviour
 {
+    //headers are for unity to create parameters
     [Header("Sound")]
     public AudioClip syllableSound;
     public float baseVolume = 0.8f;
@@ -46,8 +47,10 @@ public class SpeechNPC : MonoBehaviour
     int clipRate;
     AudioClip loadedClip;
 
+    //setup npc
     void Awake()
     {
+        //need this for audio playback, bugs out if sample rate doesn't match computer 
         sampleRate = AudioSettings.outputSampleRate;
 
         Mods = new[] { pitch, size };
@@ -57,6 +60,7 @@ public class SpeechNPC : MonoBehaviour
         LoadClip();
     }
 
+    //input check function
     public void Say(string text)
     {
         if (string.IsNullOrWhiteSpace(text)) return;
@@ -85,6 +89,7 @@ public class SpeechNPC : MonoBehaviour
         talking = null;
     }
 
+    //add other mods here later
     void ApplyMods(VoiceParams p)
     {
         p.pitch *= pitch.value;
@@ -94,6 +99,7 @@ public class SpeechNPC : MonoBehaviour
         p.volume *= Mathf.Lerp(0.8f, 1.2f, size.Normalized);
     }
 
+    //uses the params in the UI box
     VoiceParams BuildParams()
     {
         var p = new VoiceParams
@@ -108,6 +114,7 @@ public class SpeechNPC : MonoBehaviour
         return p;
     }
 
+    //builds sentence and can pause function
     IEnumerator Talk(string text)
     {
         string word = "";
@@ -135,6 +142,7 @@ public class SpeechNPC : MonoBehaviour
         talking = null;
     }
 
+    //plays sound x times, based on how many syllables are in word
     IEnumerator SpeakWord(string word)
     {
         int syllables = CountSyllables(word);
@@ -149,6 +157,7 @@ public class SpeechNPC : MonoBehaviour
         }
     }
 
+    //included y here, but can remove if too many sounds is annoying
     int CountSyllables(string word)
     {
         string w = word.ToLowerInvariant();
@@ -186,6 +195,7 @@ public class SpeechNPC : MonoBehaviour
         return result;
     }
 
+    //load sound into memory + mix down
     void LoadClip()
     {
         loadedClip = syllableSound;
