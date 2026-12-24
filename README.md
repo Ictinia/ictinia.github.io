@@ -1,2 +1,2 @@
-# natc.github.io
+# ictinia.github.io
 Personal Website
