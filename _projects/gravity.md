@@ -53,7 +53,7 @@ I created obstacles with unique effects and clear hit feedback through a stun an
 
 ### Animations
 <div class="text-image" markdown="1">
-![Door Animation](/images/gravity/door-animation.compressed.gif)
+![Door Animation](/images/gravity/door-animation-compressed.gif)
 
 I created the animation of the door opening sequence along with the characters walking programatically by swinging their limbs via. vector and a jump. 
 </div>
