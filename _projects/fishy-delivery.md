@@ -12,9 +12,6 @@ Fishy Deliveries is a fast paced racer, where the entire goal is to deliver your
 
 By Abigail Barrett, Rylan Podelco, Soren Skaar, and Nat Choe. © 2026 DigiPen
 
-![Design Diagram](/images/fishy/design-diagram.png)
-{: .image-row}
-
 ## Contributions
 
 ### UI
