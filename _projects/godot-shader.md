@@ -12,7 +12,5 @@ A Godot project implementing toon shaders and programatically making grass and t
 
 Implementation derived from [@Dylearn](https://www.youtube.com/@Dylearn)
 
-## Sub header
-
-<div class="text-image" markdown="1">
 ![Icosphere](/images/godot-shader/trees-icosphere.jpg)
+{: .image-row}
