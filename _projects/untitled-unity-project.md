@@ -1,5 +1,5 @@
 ---
-title: Untitled Unity Project
+title: 2.5D Platformer
 engine: Unity
 languages: [C#]
 tools: [Unity Version Control]
