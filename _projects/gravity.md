@@ -3,12 +3,14 @@ title: Gravity
 engine: Unreal
 languages: [Blueprint Visual Scripting]
 tools: [Perforce]
-order: 2
+order: 3
 image: /images/gravity/gravity.jpg
 gif: /images/gravity/AIcompressed.gif
 ---
 
 Gravity was a team project made in the latter half of a semester at DigiPen. The team contained 3 artists and 2 programmers including me. 
+
+By Ely Johnson, Jaden Green, Jaord Kaye, Charles Wang, and Nat Choe. © 2026 DigiPen
 
 ![Design Diagram](/images/gravity/design-diagram.png)
 {: .image-row}
