@@ -1,0 +1,16 @@
+title: "Portfolio"
+
+# A single Enter in Markdown makes a line break.
+kramdown:
+  hard_wrap: true
+
+collections:
+  projects:
+    output: true
+    permalink: /portfolio/:name
+
+defaults:
+  - scope:
+      type: projects
+    values:
+      layout: project-page

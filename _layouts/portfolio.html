@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<main>
+  <h1 class="visually-hidden">{{ page.title }}</h1>
+  <div class="projects">
+    {% assign projects = site.projects | sort: "order", "last" %}
+    {% for project in projects %}
+    <article class="project" data-engine="{{ project.engine }}">
+      <a href="{{ project.url | relative_url }}">
+        <div class="project-image" style="{% if project.image %}--image: url('{{ project.image | relative_url }}');{% endif %}{% if project.gif %}--gif: url('{{ project.gif | relative_url }}');{% endif %}"></div>
+        <h2>{{ project.title }}</h2>
+      </a>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="no-projects" role="status"></p>
+</main>
+<script src="{{ '/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
