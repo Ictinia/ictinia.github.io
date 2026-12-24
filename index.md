@@ -10,7 +10,7 @@ I also roast coffee! Check me out at [Animal Tracks](https://www.animaltracks.co
 
 ## Recent projects
 
-[Project One]({{ '/portfolio/project-one' | relative_url }})
+[Godot Grass + Trees + Shaders]({{ '/portfolio/godot-shader' | relative_url }})
 {: .more}
 
 Email
