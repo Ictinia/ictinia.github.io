@@ -234,7 +234,6 @@ pre code {
 .site {
   --sidebar-width: max(8rem, 28vw - 7rem);
   display: grid;
-  grid-template-columns: var(--sidebar-width) 1fr;
   grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
 }
 
@@ -304,7 +303,7 @@ nav a[aria-current="page"] {
 
 .projects {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   align-content: start;
   gap: 2rem 1rem;
 }
@@ -341,10 +340,6 @@ nav a[aria-current="page"] {
   .resume main {
     grid-template-columns: minmax(0, var(--column-width));
     gap: 4rem;
-  }
-
-  .projects {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 
